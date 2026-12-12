@@ -27,34 +27,39 @@ Cross-Origin-Resource-Policy: same-origin
 <!-- Robots -->
 <meta name="robots" content="index, follow">
 
+{% assign t = site.data.i18n[page.lang] %}
+
 <!-- Primary metadata -->
-<title>Platform Operations Engineer – Sebastian Hałaczkiewicz</title>
+<title>{{ t.meta_title }}</title>
 
-<meta name="description" content="Platform Operations Engineer specializing in Azure, Datadog, Windows Server, Active Directory, VMware and enterprise infrastructure reliability.">
+<meta name="description" content="{{ t.meta_description }}">
 
-<meta name="keywords" content="Platform Operations, Infrastructure Engineer, Azure, Datadog, Windows Server, Active Directory, VMware, Cloud Operations, SRE, DevOps, Monitoring">
-
-<link rel="canonical" href="{{ site.url }}" />
+<link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+<link rel="alternate" hreflang="en" href="{{ site.url }}/" />
+<link rel="alternate" hreflang="pl" href="{{ site.url }}/pl/" />
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/" />
 <meta name="theme-color" content="#2563eb" />
 
 <!-- OpenGraph -->
-<meta property="og:title" content="Platform Operations Engineer – Sebastian Hałaczkiewicz">
-<meta property="og:description" content="Azure • Datadog • Windows Server • Active Directory • VMware • Cloud Operations">
+<meta property="og:title" content="{{ t.og_title }}">
+<meta property="og:description" content="{{ t.og_description }}">
 <meta property="og:site_name" content="Sebastian Hałaczkiewicz">
-<meta property="og:url" content="{{ site.url }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:image" content="{{ site.url }}/assets/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 
 <!-- Twitter Cards -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Platform Operations Engineer – Sebastian Hałaczkiewicz">
-<meta name="twitter:description" content="Azure • Datadog • Windows Server • Active Directory • VMware • Cloud Operations">
+<meta name="twitter:title" content="{{ t.og_title }}">
+<meta name="twitter:description" content="{{ t.og_description }}">
 <meta name="twitter:image" content="{{ site.url }}/assets/og-image.webp">
 
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="manifest" href="/manifest.webmanifest" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" loading="lazy">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <!-- Preload images for performance -->
 <link rel="preload" href="/favicon.svg" as="image">
@@ -115,8 +120,8 @@ Cross-Origin-Resource-Policy: same-origin
     "Hałaczkiewicz",
     "Halaczkiewicz"
   ],
-  "jobTitle": "Platform Operations & Infrastructure Engineer",
-  "description": "Platform Operations & Infrastructure Engineer specializing in Azure, Datadog, Windows Server, Active Directory, VMware, networking and enterprise infrastructure.",
+  "jobTitle": "{{ t.hero_tag }}",
+  "description": "{{ t.meta_description }}",
   "url": "https://halaczkiewicz.it",
   "image": "https://halaczkiewicz.it/assets/og-image.webp",
   "nationality": "Poland",
@@ -128,12 +133,6 @@ Cross-Origin-Resource-Policy: same-origin
     "@type": "Organization",
     "name": "Etteplan"
   },
-  "alumniOf": [
-    { "@type": "Organization", "name": "Nestlé Polska" },
-    { "@type": "Organization", "name": "Credit Agricole Bank Polska" },
-    { "@type": "Organization", "name": "Atos Poland" },
-    { "@type": "Organization", "name": "GR8 Tech" }
-  ],
   "knowsAbout": [
     "Azure",
     "Datadog",

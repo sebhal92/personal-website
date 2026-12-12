@@ -1,8 +1,9 @@
+{% assign t = site.data.i18n[page.lang] %}
 <section id="expertise" class="py-20 bg-white">
 
     <div class="max-w-5xl mx-auto px-6">
-        <h2 class="text-3xl font-bold text-slate-900 mb-12" data-t="expertise-title">
-            Cloud, Infrastructure & Microsoft Ecosystem
+        <h2 class="text-3xl font-bold text-slate-900 mb-12">
+            {{ t.expertise_title }}
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -14,10 +15,8 @@
                               stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
                     </svg>
                 </div>
-                <h3 class="font-bold text-slate-900 mb-2" data-t="exp-card1-title">Windows Server</h3>
-                <p class="text-sm text-slate-600" data-t="exp-card1-desc">
-                    Deep expertise in OS maintenance, security patching, role-based configuration and enterprise infrastructure support.
-                </p>
+                <h3 class="font-bold text-slate-900 mb-2">{{ t.exp_card1_title }}</h3>
+                <p class="text-sm text-slate-600">{{ t.exp_card1_desc }}</p>
             </div>
 
             <div class="expertise-card p-6 rounded-2xl bg-slate-50 border border-slate-100">
@@ -27,10 +26,8 @@
                               stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
                     </svg>
                 </div>
-                <h3 class="font-bold text-slate-900 mb-2" data-t="exp-card2-title">Active Directory</h3>
-                <p class="text-sm text-slate-600" data-t="exp-card2-desc">
-                    IAM, Group Policy management, Domain Controller health monitoring and secure access control in enterprise environments.
-                </p>
+                <h3 class="font-bold text-slate-900 mb-2">{{ t.exp_card2_title }}</h3>
+                <p class="text-sm text-slate-600">{{ t.exp_card2_desc }}</p>
             </div>
 
             <div class="expertise-card p-6 rounded-2xl bg-slate-50 border border-slate-100">
@@ -40,10 +37,8 @@
                               stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
                     </svg>
                 </div>
-                <h3 class="font-bold text-slate-900 mb-2" data-t="exp-card3-title">Azure Cloud & Hybrid</h3>
-                <p class="text-sm text-slate-600" data-t="exp-card3-desc">
-                    Management of Azure resources, virtual networks, cloud identities and hybrid infrastructure for enterprise environments.
-                </p>
+                <h3 class="font-bold text-slate-900 mb-2">{{ t.exp_card3_title }}</h3>
+                <p class="text-sm text-slate-600">{{ t.exp_card3_desc }}</p>
             </div>
 
             <div class="expertise-card p-6 rounded-2xl bg-slate-50 border border-slate-100">
@@ -54,10 +49,8 @@
                         <circle cx="12" cy="12" r="3"></circle>
                     </svg>
                 </div>
-                <h3 class="font-bold text-slate-900 mb-2" data-t="exp-card4-title">Platform & Operations</h3>
-                <p class="text-sm text-slate-600" data-t="exp-card4-desc">
-                    Platform operations monitoring, PowerShell automation, incident and change management aligned with SRE practices.
-                </p>
+                <h3 class="font-bold text-slate-900 mb-2">{{ t.exp_card4_title }}</h3>
+                <p class="text-sm text-slate-600">{{ t.exp_card4_desc }}</p>
             </div>
 
         </div>
