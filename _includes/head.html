@@ -107,6 +107,17 @@ Cross-Origin-Resource-Policy: same-origin
         #skills th:nth-child(3),
         #skills td:nth-child(3) { width: 30%; }
     }
+
+    /* Nav – mobile: tighter spacing so the links fit narrow screens */
+    @media (max-width: 640px) {
+        nav .space-x-8 > :not([hidden]) ~ :not([hidden]) {
+            margin-left: 0.75rem;
+        }
+        nav .px-6 {
+            padding-left: 0.75rem;
+            padding-right: 0.75rem;
+        }
+    }
 </style>
 
 <!-- Schema.org Person -->
