@@ -23,23 +23,6 @@
   font-display: swap;
 }
 
-/* === LOCAL GEIST === */
-@font-face {
-  font-family: 'Geist';
-  src: url('/assets/fonts/Geist-Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Geist';
-  src: url('/assets/fonts/Geist-Medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* === TAILWIND === */
 @tailwind base;
 @tailwind components;
