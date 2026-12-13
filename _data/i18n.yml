@@ -59,7 +59,7 @@ en:
   skip_link: 'Skip to content'
   back_to_top: 'Back to top'
   about_title: 'About me'
-  about_desc: 'Platform & Infrastructure Engineer with 10+ years of hands-on experience across Windows Server, Active Directory, VMware, Azure and enterprise networking. I focus on reliability, automation and operational excellence - from on-premises data centers to hybrid cloud. Currently supporting high-availability infrastructure at Etteplan.'
+  about_desc: 'Based in Wrocław, Poland. I enjoy the invisible work that keeps businesses alive: automation, monitoring, clear documentation and calm incident response. For me, the best compliment is when nobody notices the infrastructure, because it just works.'
   cv_button: 'Download CV'
 
 pl:
@@ -123,5 +123,5 @@ pl:
   skip_link: 'Przejdź do treści'
   back_to_top: 'Powrót na górę'
   about_title: 'O mnie'
-  about_desc: 'Inżynier Platformy i Infrastruktury z ponad 10-letnim doświadczeniem w Windows Server, Active Directory, VMware, Azure i sieciach enterprise. Skupiam się na niezawodności, automatyzacji i doskonałości operacyjnej - od centrów danych po chmurę hybrydową. Obecnie wspieram infrastrukturę wysokiej dostępności w Etteplan.'
+  about_desc: 'Mieszkam we Wrocławiu. Największą satysfakcję daje mi praca, której nie widać: automatyzacja, monitoring, dobra dokumentacja i spokojne ogarnianie incydentów. Dla mnie najlepszy komplement to sytuacja, gdy nikt nie zauważa infrastruktury, bo po prostu działa.'
   cv_button: 'Pobierz CV'
