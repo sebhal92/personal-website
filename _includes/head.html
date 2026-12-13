@@ -1,5 +1,5 @@
 <!-- ========================================================= -->
-<!-- SECURITY HEADERS (HTTP-ONLY — GitHub Pages does not support them) -->
+<!-- SECURITY HEADERS (HTTP-ONLY - GitHub Pages does not support them) -->
 <!-- Included here for documentation purposes and as feature template. -->
 <!-- ========================================================= -->
 <!--
@@ -23,9 +23,6 @@ Cross-Origin-Resource-Policy: same-origin
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=(), payment=()">
 <meta name="color-scheme" content="light">
-
-<!-- Robots -->
-<meta name="robots" content="index, follow">
 
 {% assign t = site.data.i18n[page.lang] %}
 
@@ -61,7 +58,8 @@ Cross-Origin-Resource-Policy: same-origin
 <link rel="manifest" href="/manifest.webmanifest" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!-- Preload images for performance -->
+<!-- Preloads for performance -->
+<link rel="preload" href="/assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/favicon.svg" as="image">
 
 <!-- Tailwind CSS (critical path optimized) -->
@@ -70,8 +68,37 @@ Cross-Origin-Resource-Policy: same-origin
 
 <!-- Styles -->
 <style>
-    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; scroll-behavior: smooth; }
-    img { aspect-ratio: auto; }
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+
+    /* Smooth scrolling - disabled for users who prefer reduced motion */
+    @media (prefers-reduced-motion: no-preference) {
+        html { scroll-behavior: smooth; }
+    }
+
+    /* Skip link - visible only on keyboard focus */
+    .skip-link {
+        position: fixed;
+        left: 1rem;
+        top: -100px;
+        z-index: 9999;
+        padding: .6rem 1.2rem;
+        background: #2563eb;
+        color: #fff;
+        font-weight: 600;
+        border-radius: .5rem;
+        text-decoration: none;
+        transition: top .2s;
+    }
+    .skip-link:focus {
+        top: 1rem;
+    }
+
+    /* Visible focus ring for keyboard users */
+    a:focus-visible,
+    button:focus-visible {
+        outline: 2px solid #2563eb;
+        outline-offset: 2px;
+    }
 
     .timeline-line { position: absolute; left: 50%; width: 2px; height: 100%; background-color: #e2e8f0; transform: translateX(-50%); }
     .timeline-dot { position: absolute; left: 50%; width: 12px; height: 12px; background-color: #3b82f6; border: 2px solid #fff; border-radius: 50%; transform: translateX(-50%); z-index: 10; }
@@ -83,7 +110,7 @@ Cross-Origin-Resource-Policy: same-origin
         .timeline-dot { left: 24px; }
     }
 
-    /* Skills Matrix – mobile optimization */
+    /* Skills Matrix - mobile optimization */
     @media (max-width: 640px) {
         #skills table th,
         #skills table td {
@@ -108,7 +135,7 @@ Cross-Origin-Resource-Policy: same-origin
         #skills td:nth-child(3) { width: 30%; }
     }
 
-    /* Nav – mobile: tighter spacing so the links fit narrow screens */
+    /* Nav - mobile: tighter spacing so the links fit narrow screens */
     @media (max-width: 640px) {
         nav .space-x-8 > :not([hidden]) ~ :not([hidden]) {
             margin-left: 0.75rem;

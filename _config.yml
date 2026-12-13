@@ -1,8 +1,6 @@
-title: "Platform Operations & Infrastructure Engineer – Sebastian Hałaczkiewicz"
-description: "Platform Operations & Infrastructure Engineer specializing in Azure, Datadog, Windows Server, Active Directory, VMware, networking and enterprise infrastructure."
 url: "https://halaczkiewicz.it"
 
-# GitHub Pages – disable default theme
+# GitHub Pages - disable default theme
 theme: null
 
 # Markdown engine
@@ -21,10 +19,6 @@ exclude:
   - node_modules/
   - package.json
   - package-lock.json
-
-# Include assets folder
-include:
-  - assets
 
 # Future-proof settings
 kramdown:

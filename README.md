@@ -1,4 +1,4 @@
-# Personal Website – Sebastian Hałaczkiewicz
+# Personal Website - Sebastian Hałaczkiewicz
 
 This repository contains the source code of my personal website:
 

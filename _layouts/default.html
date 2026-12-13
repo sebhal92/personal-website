@@ -6,12 +6,17 @@
 
 <body class="antialiased" id="top">
 
+    {% assign t = site.data.i18n[page.lang] %}
+    <a href="#main-content" class="skip-link">{{ t.skip_link }}</a>
+
     {% include nav.html %}
 
     <!-- MAIN LANDMARK FOR ACCESSIBILITY -->
     <main id="main-content">
 
         {% include hero.html %}
+
+        {% include about.html %}
 
         {% include expertise.html %}
 
