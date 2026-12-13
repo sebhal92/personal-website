@@ -2,7 +2,7 @@
   "name": "Sebastian Hałaczkiewicz",
   "short_name": "SH",
   "start_url": "/",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#2563eb",
   "theme_color": "#2563eb",
   "icons": [
